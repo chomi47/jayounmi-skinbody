@@ -1634,8 +1634,8 @@ export const blogPosts: BlogPost[] = [
           "뼈의 형태는 미용 손 관리로 바꿀 수 없습니다. 사진을 남길 때는 조명과 거리, 턱에 들어간 힘을 함께 살펴보세요."
         ],
         "inlineImage": {
-          "src": "/images/blog-2026-12-01-jaw-habits-02.png",
-          "alt": "일상 식사와 물 한 컵을 준비한 연출 사진",
+          "src": "/images/blog-2026-12-01-jaw-habits-02-korean-woman.png",
+          "alt": "한국인 여성이 편안하게 식사하는 연출 사진",
           "caption": "씹는 습관을 살펴보는 일상의 연출 이미지입니다."
         },
         "points": [
@@ -1651,8 +1651,8 @@ export const blogPosts: BlogPost[] = [
           "특정 체크 항목이 여러 개라고 해서 저작근이 두꺼워졌다고 결론 내릴 수는 없습니다. 통증이나 기능의 문제는 치과에서 확인해야 합니다."
         ],
         "inlineImage": {
-          "src": "/images/blog-2026-12-01-jaw-habits-03.png",
-          "alt": "입과 턱의 힘을 편하게 쉬는 성인의 옆모습 연출 사진",
+          "src": "/images/blog-2026-12-01-jaw-habits-03-korean-woman.png",
+          "alt": "한국인 여성이 업무 중 턱과 어깨 힘을 쉬는 연출 사진",
           "caption": "턱에 힘이 들어간 순간을 알아차리는 연출 이미지입니다."
         },
         "points": [
@@ -1669,8 +1669,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-jaw-habits-04.png",
-          "alt": "빈 메모지와 펜, 물컵을 둔 연출 사진",
-          "caption": "불편한 시간과 습관을 기록하기 위한 연출 이미지입니다."
+          "alt": "한국인 여성이 식사 음식을 작게 나누는 연출 사진",
+          "caption": "음식을 작게 나눠 먹는 장면의 연출 이미지입니다."
         },
         "bookingNote": "미용 관리 범위를 상담하고 싶다면 홈페이지 상단의 네이버 예약을 이용해 주세요."
       },
