@@ -1787,7 +1787,7 @@ export const blogPosts: BlogPost[] = [
       ]
     }
   ]
-},,
+},
   {
     "id": "face-contour-after-weight-change-guide",
     "category": "얼굴윤곽 관리",
