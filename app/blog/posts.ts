@@ -2648,6 +2648,93 @@ export const blogPosts: BlogPost[] = [
         "bookingNote": "상담 가능한 시간은 홈페이지 상단의 네이버 예약에서 확인해 주세요."
       }
     ]
+  },
+  {
+    "id": "pregnancy-night-leg-cramp-check-guide",
+    "category": "산전관리",
+    "title": "임신 중 밤마다 종아리가 당겨 깰 때, 쥐와 진료 신호를 먼저 구분합니다",
+    "summary": "임신 중기 이후 흔한 밤 다리 쥐의 특징과 풀어 주는 순서, 혈전처럼 진료가 먼저인 신호, 산전관리 상담 전 확인할 내용을 정리합니다.",
+    "date": "2026.12.02",
+    "readTime": "4분",
+    "image": "/images/blog-2026-12-02-pregnancy-leg-cramp-01.png",
+    "imageAlt": "겨울밤 침실에서 침대에 앉아 종아리를 감싸 쥔 한국인 성인 임신부의 연출 사진",
+    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "preserveImageRatio": true,
+    "intro": [
+      "새벽에 종아리가 갑자기 단단하게 굳어 잠에서 깨는 일은 임신 중 자주 듣는 불편입니다. 해가 짧고 밤이 긴 12월에는 누워 있는 시간이 길어 이 불편이 더 크게 느껴질 수 있습니다.",
+      "이 글은 다리를 풀어 주는 방법보다 먼저, 흔한 근육 경련과 진료가 필요한 다리 통증을 어떻게 구분하는지에 초점을 둔 일반 안내입니다."
+    ],
+    "sections": [
+      {
+        "heading": "흔한 다리 쥐는 어떤 모습인가요",
+        "paragraphs": [
+          "다리 쥐는 근육이 갑자기 강하게 수축하는 경련으로 주로 종아리에 생깁니다. 호주 정부 건강 정보 사이트 Pregnancy, Birth and Baby는 임신한 사람 10명 중 최대 3명 정도가 겪고, 임신 중기·후기의 밤에 더 흔하다고 설명합니다.",
+          "원인은 아직 명확하지 않습니다. 체중 증가, 신경 압박, 근육으로 가는 혈류 변화 등이 거론됩니다. 대개 몇 분 안에 풀리고, 이후 뻐근함이 잠시 남을 수 있습니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-02-pregnancy-leg-cramp-02.png",
+          "alt": "침대에 앉아 수건을 발에 걸고 종아리를 늘리는 한국인 성인 임신부의 연출 사진",
+          "caption": "발끝을 몸 쪽으로 당겨 종아리를 늘리는 동작의 연출 이미지입니다."
+        }
+      },
+      {
+        "heading": "쥐가 났을 때의 순서",
+        "paragraphs": [
+          "NHS는 발끝을 발목 쪽으로 당겨 근육을 늘리는 방법과 평소 발목 운동을 안내합니다. 배 때문에 손이 닿지 않는다면 수건을 발바닥에 걸어 당겨도 됩니다."
+        ],
+        "points": [
+          "발끝을 몸 쪽으로 천천히 당겨 종아리를 늘립니다",
+          "풀린 뒤 손바닥으로 종아리를 부드럽게 쓸어 줍니다",
+          "가능하면 잠시 일어나 걸어 봅니다"
+        ]
+      },
+      {
+        "heading": "관리보다 진료가 먼저인 다리",
+        "paragraphs": [
+          "임신 중에는 다리 정맥에 혈전이 생길 위험도 높아집니다. 영국 왕립산부인과학회(RCOG)는 한쪽 다리가 붓고 붉거나 뜨겁고, 서거나 걸을 때 통증이 이어진다면 바로 의사나 조산사에게 알리라고 안내합니다.",
+          "이런 경우에는 마사지를 하지 말고 담당 산부인과에 먼저 연락해 주세요. 숨이 차거나 가슴이 아프다면 즉시 응급 진료를 받아야 합니다. 양쪽 다리가 비슷하게 붓는 것은 임신 중 흔할 수 있지만, 걱정된다면 진료에서 확인하는 편이 안전합니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-02-pregnancy-leg-cramp-03.png",
+          "alt": "겨울 저녁 소파에서 다리를 쿠션 위에 올리고 쉬는 한국인 성인 임신부의 연출 사진",
+          "caption": "다리를 올리고 쉬는 모습의 연출 이미지입니다."
+        }
+      },
+      {
+        "heading": "산전관리 상담 전에 확인하는 내용",
+        "paragraphs": [
+          "자연미 피부바디의 산전관리는 담당 의료진이 괜찮다고 확인한 경우에만 진행합니다. 상담에서는 최근 진료 내용과 다리 상태를 먼저 여쭙고, 옆으로 누운 편한 자세에서 손바닥으로 가볍게 쓸어 올리는 방식으로 진행합니다. 종아리 깊은 곳을 세게 누르지 않으며, 관리가 경련이나 저림을 치료한다고 안내하지 않습니다.",
+          "쥐가 난 날짜와 시간, 그날 서 있거나 앉아 있던 시간을 간단히 적어 두면 진료와 상담에서 상황을 설명하기 쉽습니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-02-pregnancy-leg-cramp-04.png",
+          "alt": "소파에 앉아 수첩에 수면과 컨디션을 적는 한국인 성인 임신부의 연출 사진",
+          "caption": "증상과 수면을 기록하는 모습의 연출 이미지입니다."
+        }
+      },
+      {
+        "heading": "자주 묻는 질문",
+        "paragraphs": [],
+        "faqs": [
+          {
+            "question": "영양제를 먹으면 다리 쥐가 줄어드나요?",
+            "answer": "필요 여부는 개인 상태에 따라 다릅니다. 담당 의사와 상의해 정하시는 것이 맞습니다."
+          },
+          {
+            "question": "임신 중 다리 관리만 받을 수 있나요?",
+            "answer": "담당 의료진 확인 뒤 상담을 거쳐 다리 중심으로 진행할 수 있습니다."
+          }
+        ]
+      },
+      {
+        "heading": "대구 신매동 상담과 참고 자료",
+        "paragraphs": [
+          "대구 수성구 신매동 자연미 피부바디는 1인 관리실입니다. 의료진 확인을 받으신 뒤 현재 몸 상태를 알려 주시면 무리 없는 범위를 상담합니다.",
+          "참고: Pregnancy, Birth and Baby 「Leg cramps during pregnancy」(https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/leg-cramps-during-pregnancy), NHS 「Common health problems in pregnancy」(https://www.nhs.uk/pregnancy/common-symptoms/common-health-problems/), RCOG 「Diagnosis and treatment of venous thrombosis in pregnancy and after birth」(https://www.rcog.org.uk/for-the-public/browse-our-patient-information/diagnosis-and-treatment-of-venous-thrombosis-in-pregnancy-and-after-birth). 일반 정보이며 개인의 진단·치료를 대신하지 않습니다."
+        ],
+        "bookingNote": "상담 가능한 시간은 홈페이지 상단의 네이버 예약에서 확인해 주세요."
+      }
+    ]
   }
 ];
 
