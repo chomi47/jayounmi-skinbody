@@ -3321,8 +3321,8 @@ export const blogPosts: BlogPost[] = [
     "summary": "대구 신매동 피부관리실을 처음 찾는 분을 위해 예약 방식, 시간·가격, 상담 질문, 미용 관리의 범위, 위치 정보를 비교하는 기준을 정리했습니다.",
     "date": "2026.12.06",
     "readTime": "4분",
-    "image": "/images/blog-2026-12-06-sinmae-room-choice-01.png",
-    "imageAlt": "버스 창가에서 휴대전화를 들고 이동하는 성인 여성의 연출 이미지",
+    "image": "/images/blog-2026-12-06-sinmae-thumb-01.png",
+    "imageAlt": "휴대전화로 피부관리실 정보를 비교하는 성인 여성과 예약 전 확인 문구가 들어간 정사각 썸네일 연출 이미지",
     "imageCaption": "내용을 설명하기 위한 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다.",
     "preserveImageRatio": true,
     "intro": [
