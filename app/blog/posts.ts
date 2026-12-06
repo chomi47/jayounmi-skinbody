@@ -3323,7 +3323,6 @@ export const blogPosts: BlogPost[] = [
     "readTime": "4분",
     "image": "/images/blog-2026-12-06-sinmae-thumb-01.png",
     "imageAlt": "휴대전화로 피부관리실 정보를 비교하는 성인 여성과 예약 전 확인 문구가 들어간 정사각 썸네일 연출 이미지",
-    "imageCaption": "내용을 설명하기 위한 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다.",
     "preserveImageRatio": true,
     "intro": [
       "대구 신매동에서 피부관리실을 처음 고르는 날에는 사진과 후기가 먼저 눈에 들어옵니다. 하지만 같은 피부관리실이어도 예약 방식, 관리하는 사람, 안내하는 정보의 깊이가 다릅니다. 이 글은 예약 버튼을 누르기 전에 비교해 볼 다섯 가지 기준을 순서대로 정리한 체크리스트입니다.",
@@ -3338,7 +3337,7 @@ export const blogPosts: BlogPost[] = [
         "inlineImage": {
           "src": "/images/blog-2026-12-06-sinmae-room-choice-02.png",
           "alt": "노트북으로 피부관리실 정보를 비교하며 메모하는 성인 여성의 연출 이미지",
-          "caption": "정보를 비교하며 메모하는 장면의 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+          "caption": ""
         },
         "points": [
           "예약이 필요한지",
@@ -3354,7 +3353,7 @@ export const blogPosts: BlogPost[] = [
         "inlineImage": {
           "src": "/images/blog-2026-12-06-sinmae-room-choice-03.png",
           "alt": "창가에서 따뜻한 차를 들고 생각을 정리하는 성인 여성의 연출 이미지",
-          "caption": "천천히 비교하며 생각을 정리하는 장면의 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+          "caption": ""
         },
         "points": [
           "얼굴윤곽 집중관리 약 40분: 1회 45,000원 · 10회 400,000원",
@@ -3369,7 +3368,7 @@ export const blogPosts: BlogPost[] = [
         "inlineImage": {
           "src": "/images/blog-2026-12-06-sinmae-room-choice-04.png",
           "alt": "외출 전 목도리를 두르고 방문을 준비하는 성인 여성의 연출 이미지",
-          "caption": "방문을 준비하는 장면의 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+          "caption": ""
         },
         "faqs": [
           {
@@ -3395,7 +3394,7 @@ export const blogPosts: BlogPost[] = [
         "inlineImage": {
           "src": "/images/blog-2026-12-06-sinmae-room-choice-05.png",
           "alt": "따뜻한 차를 들고 차분히 기다리는 성인 여성의 연출 이미지",
-          "caption": "차분히 방문 시간을 기다리는 장면의 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+          "caption": ""
         }
       },
       {
