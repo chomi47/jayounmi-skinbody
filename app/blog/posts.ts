@@ -33,8 +33,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.11.29",
     "readTime": "5분",
     "image": "/images/blog-2026-11-29-brow-comfort-01.png",
-    "imageAlt": "눈을 감고 이마와 미간을 쉬는 사람의 연출 사진",
-    "imageCaption": "내용을 설명하기 위한 연출 이미지입니다. 실제 고객이나 관리실 장면은 아닙니다.",
+    "imageAlt": "눈을 감고 이마와 미간을 쉬는 사람",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": "미간을 찌푸리고 있다는 사실을 뒤늦게 알아차리는 날이 있습니다. 화면에 집중했는지, 눈이 부셨는지, 잠을 충분히 잤는지 이유는 하나로 단정하기 어렵습니다. 이마와 눈썹 사이의 편안함을 스스로 살피는 방법과 미용 관리가 할 수 있는 범위를 나눠 봅니다.",
     "sections": [
@@ -59,8 +59,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-11-29-brow-comfort-02.png",
-          "alt": "화면을 잠시 멈추고 창밖으로 시선을 돌리는 사람의 연출 사진",
-          "caption": "화면을 쉬는 생활 장면을 설명하기 위한 연출 이미지입니다."
+          "alt": "화면을 잠시 멈추고 창밖으로 시선을 돌리는 사람",
+          "caption": ""
         },
         "points": [
           "글씨 크기와 화면 밝기 조절하기",
@@ -77,8 +77,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-11-29-brow-comfort-03.png",
-          "alt": "조명을 조정하며 화면 환경을 살피는 손의 연출 사진",
-          "caption": "화면·조명 습관을 설명하기 위한 연출 이미지입니다."
+          "alt": "조명을 조정하며 화면 환경을 살피는 손",
+          "caption": ""
         }
       },
       {
@@ -860,8 +860,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-face-skin-condition-ai.png",
-          "alt": "보습과 피부 상태를 살피는 설명용 AI 생성 이미지",
-          "caption": "AI 생성 예시 · 피부 상태와 보습을 살피는 장면"
+          "alt": "보습과 피부 상태를 살피는 설명용 이미지",
+          "caption": ""
         }
       },
       {
@@ -945,7 +945,7 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.11.28",
     "readTime": "5분",
     "image": "/images/blog-2026-11-28-face-check-photo.png",
-    "imageAlt": "거울 앞에서 얼굴 상태를 살피는 사람의 연출 사진",
+    "imageAlt": "거울 앞에서 얼굴 상태를 살피는 사람",
     "preserveImageRatio": true,
     "intro": "거울 속 얼굴이 평소보다 넓어 보이는 날이 있습니다. 사진의 조명, 수면, 피부의 건조함과 일시적인 붓기 등 여러 조건이 겹칠 수 있습니다. 아래 항목은 원인을 진단하는 검사가 아니라, 상담 전에 오늘의 상태를 정리하는 메모입니다.",
     "sections": [
@@ -1024,7 +1024,7 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.11.28",
     "readTime": "5분",
     "image": "/images/blog-2026-11-28-care-scope-photo.png",
-    "imageAlt": "편안한 손 관리 장면을 담은 연출 사진",
+    "imageAlt": "편안한 손 관리 장면을 담은 사진",
     "preserveImageRatio": true,
     "intro": "수술이나 주사 없이 얼굴선을 정돈할 수 있다는 말을 들으면 기대가 커집니다. 하지만 손으로 하는 미용 관리와 의료 시술은 목적과 범위가 다릅니다. 상담 전에 가능한 일과 기대하기 어려운 일을 나눠 보는 것이 중요합니다.",
     "sections": [
@@ -1142,7 +1142,7 @@ export const blogPosts: BlogPost[] = [
       {
         "heading": "사진을 다룰 때 지킬 점",
         "paragraphs": [
-          "고객 얼굴 사진은 개인 정보입니다. 촬영·보관·외부 공개는 각각 별도의 동의가 필요합니다. 이 글의 대표 이미지는 실제 고객의 전후 사진이 아니라, 촬영 환경을 설명하는 연출 사진입니다.",
+          "고객 얼굴 사진은 개인 정보입니다. 촬영·보관·외부 공개는 각각 별도의 동의가 필요합니다.",
           "공개된 전후 사진을 보더라도 촬영 조건과 시기, 개인차를 함께 살펴보세요. 다른 사람의 사진을 내 결과처럼 기대하지 않는 것이 좋습니다."
         ],
         "points": [
@@ -1182,7 +1182,7 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.11.28",
     "readTime": "5분",
     "image": "/images/blog-2026-11-28-prenatal-care-photo.png",
-    "imageAlt": "임신 중 피부 상태를 살피는 사람의 연출 사진",
+    "imageAlt": "임신 중 피부 상태를 살피는 사람",
     "preserveImageRatio": true,
     "intro": "임신 중에는 얼굴이나 손이 평소와 다르게 느껴질 수 있습니다. 그렇다고 모든 붓기를 같은 이유로 설명하거나 관리로 풀려고 하면 안 됩니다. 갑작스러운 변화가 있는지 먼저 살피고 담당 의료진의 안내를 확인한 뒤, 편안한 피부관리의 범위를 생각해 보세요.",
     "sections": [
@@ -1262,7 +1262,7 @@ export const blogPosts: BlogPost[] = [
     "readTime": "4분",
     "image": "/images/blog-2026-11-28-winter-face-care-photo.png",
     "imageAlt": "겨울철 목과 턱선에 보습제를 바르는 사람의 AI 예시 이미지",
-    "imageCaption": "AI로 만든 설명용 예시 이미지입니다. 실제 고객이나 관리실 사진이 아닙니다.",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": "같은 얼굴윤곽관리라도 계절에 따라 살피는 순서가 달라집니다. 기온과 습도가 낮아지는 가을·겨울에는 피부가 쉽게 건조해지고, 추위에 어깨와 목이 움츠러들기 쉽습니다. 이 글은 계절이 바뀔 때 무엇을 다르게 보는지, 집에서는 무엇을 챙기면 좋은지 정리한 안내입니다.",
     "sections": [
@@ -1352,8 +1352,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.11.29",
     "readTime": "4분",
     "image": "/images/blog-2026-11-29-postpartum-skin-moisturizer.png",
-    "imageAlt": "세안 후 볼에 보습제를 바르는 장면의 연출 이미지",
-    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객이나 관리실 사진이 아닙니다.",
+    "imageAlt": "세안 후 볼에 보습제를 바르는 장면",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": "출산 후에는 임신 중 생긴 기미와 함께 세안 후 당김, 각질, 예민함을 함께 느끼는 경우가 많습니다. 색소가 먼저 눈에 띄지만, 관리 순서는 피부가 편안한 상태인지부터 확인하는 것이 좋습니다. 이 글은 산후 피부를 살필 때 자연미 피부바디가 기준으로 삼는 순서와 집에서 챙길 습관을 정리한 안내입니다.",
     "sections": [
@@ -1377,8 +1377,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-11-29-postpartum-gentle-cleansing.png",
-          "alt": "미지근한 물로 순하게 세안하는 뒷모습 연출 이미지",
-          "caption": "연출 이미지: 짧고 순한 세안"
+          "alt": "미지근한 물로 순하게 세안하는 뒷모습 이미지",
+          "caption": ""
         }
       },
       {
@@ -1389,8 +1389,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-11-29-postpartum-sunscreen-window.png",
-          "alt": "창가에 놓인 자외선 차단제와 보습제, 젖병의 연출 이미지",
-          "caption": "연출 이미지: 창가에서도 자외선 차단"
+          "alt": "창가에 놓인 자외선 차단제와 보습제, 젖병",
+          "caption": ""
         }
       },
       {
@@ -1406,8 +1406,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-11-29-postpartum-night-moisturizer.png",
-          "alt": "머리맡 협탁의 보습 크림을 집는 손의 연출 이미지",
-          "caption": "연출 이미지: 밤중 수유 뒤 보습"
+          "alt": "머리맡 협탁의 보습 크림을 집는 손",
+          "caption": ""
         }
       },
       {
@@ -1441,8 +1441,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.01",
     "readTime": "4분",
     "image": "/images/blog-2026-12-01-morning-swelling-late-ramen.png",
-    "imageAlt": "밤늦은 식탁 위 라면 그릇과 11시를 가리키는 벽시계의 연출 이미지",
-    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객이나 관리실 사진이 아닙니다.",
+    "imageAlt": "밤늦은 식탁 위 라면 그릇과 11시를 가리키는 벽시계",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": "연말 모임이 잦은 12월에는 늦은 시간 국물 요리나 라면을 먹고 다음 날 얼굴이 부어 당황하는 일이 늘어납니다. 마음이 급하면 얼굴부터 세게 문지르기 쉽지만, 자연미 피부바디는 붓기가 내려갈 길을 먼저 여는 순서를 권합니다. 이 글은 짠 음식 뒤 아침 붓기를 이해하고 집에서 순서대로 다루는 방법을 정리한 안내입니다.",
     "sections": [
@@ -1468,8 +1468,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-morning-swelling-collarbone.png",
-          "alt": "손끝을 쇄골 위에 가볍게 대고 바깥으로 쓸어 내리는 동작의 연출 이미지",
-          "caption": "연출 이미지: 쇄골 위를 안쪽에서 바깥쪽으로"
+          "alt": "손끝을 쇄골 위에 가볍게 대고 바깥으로 쓸어 내리는 동작",
+          "caption": ""
         }
       },
       {
@@ -1485,8 +1485,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-morning-swelling-water.png",
-          "alt": "겨울 아침 창가 주방 조리대 위 물 한 컵과 수건의 연출 이미지",
-          "caption": "연출 이미지: 아침 물 한 컵부터"
+          "alt": "겨울 아침 창가 주방 조리대 위 물 한 컵과 수건",
+          "caption": ""
         }
       },
       {
@@ -1496,8 +1496,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-morning-swelling-ear-jaw.png",
-          "alt": "창가에서 귀 앞쪽을 손가락으로 가볍게 누르는 여성의 연출 이미지",
-          "caption": "연출 이미지: 귀 앞뒤는 살살 가볍게"
+          "alt": "창가에서 귀 앞쪽을 손가락으로 가볍게 누르는 여성",
+          "caption": ""
         }
       },
       {
@@ -1531,8 +1531,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.01",
     "readTime": "5분",
     "image": "/images/blog-2026-12-01-postnatal-home-01.png",
-    "imageAlt": "집 창가에서 편하게 앉아 있는 성인 여성의 연출 사진",
-    "imageCaption": "산후 첫 달의 휴식을 설명하는 연출 이미지입니다. 실제 고객이나 관리실 사진은 아닙니다.",
+    "imageAlt": "집 창가에서 편하게 앉아 있는 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": "조리원에서 집으로 돌아오면 하루의 속도가 달라집니다. 수유와 돌봄, 집안일이 한꺼번에 시작되지만 몸의 회복은 정해진 날짜에 맞춰 끝나지 않습니다. 산후 첫 달을 잘 보내려면 무엇을 더 할지보다 어디서 부담을 덜지 먼저 살펴보는 편이 좋습니다.",
     "sections": [
@@ -1544,8 +1544,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-postnatal-home-02.png",
-          "alt": "집 안 의자 옆에 쿠션과 물을 준비한 손의 연출 사진",
-          "caption": "휴식 자리를 준비하는 장면을 설명한 연출 이미지입니다."
+          "alt": "집 안 의자 옆에 쿠션과 물을 준비한 손",
+          "caption": ""
         },
         "points": [
           "오늘 꼭 해야 할 일과 미뤄도 되는 일 구분하기",
@@ -1561,8 +1561,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-postnatal-home-03.png",
-          "alt": "집에서 팔을 쿠션에 기대고 앉은 사람의 뒷모습 연출 사진",
-          "caption": "팔을 받치고 자세를 바꾸는 생활 장면의 연출 이미지입니다."
+          "alt": "집에서 팔을 쿠션에 기대고 앉은 사람의 뒷모습 사진",
+          "caption": ""
         },
         "points": [
           "팔꿈치 아래에 쿠션 받치기",
@@ -1590,8 +1590,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-postnatal-home-04.png",
-          "alt": "집 안 머리맡 물컵과 담요를 놓은 연출 사진",
-          "caption": "집에서 쉬는 시간을 떠올리기 위한 연출 이미지입니다."
+          "alt": "집 안 머리맡 물컵과 담요를 놓은 사진",
+          "caption": ""
         },
         "bookingNote": "방문을 원하시면 홈페이지 상단의 네이버 예약을 이용해 주세요."
       },
@@ -1619,8 +1619,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.01",
     "readTime": "5분",
     "image": "/images/blog-2026-12-01-jaw-habits-01.png",
-    "imageAlt": "거울 앞에서 턱 주변에 손을 가볍게 대고 살피는 성인의 연출 사진",
-    "imageCaption": "턱 주변을 살피는 장면을 설명한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "거울 앞에서 턱 주변에 손을 가볍게 대고 살피는 성인",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "하관이 넓어 보이는 날에는 턱뼈부터 떠올리기 쉽습니다. 하지만 사진 각도와 표정, 씹는 근육의 긴장도 인상을 달라 보이게 할 수 있습니다. 한 장의 사진만으로 원인을 판단하지 않고 일상에서 확인할 수 있는 항목을 나눠 봅니다.",
@@ -1635,8 +1635,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-jaw-habits-02-korean-woman.png",
-          "alt": "한국인 여성이 편안하게 식사하는 연출 사진",
-          "caption": "씹는 습관을 살펴보는 일상의 연출 이미지입니다."
+          "alt": "한국인 여성이 편안하게 식사하는 사진",
+          "caption": ""
         },
         "points": [
           "이를 꽉 무는 시간이 있는지 보기",
@@ -1652,8 +1652,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-jaw-habits-03-korean-woman.png",
-          "alt": "한국인 여성이 업무 중 턱과 어깨 힘을 쉬는 연출 사진",
-          "caption": "턱에 힘이 들어간 순간을 알아차리는 연출 이미지입니다."
+          "alt": "한국인 여성이 업무 중 턱과 어깨 힘을 쉬는 사진",
+          "caption": ""
         },
         "points": [
           "화면을 볼 때 이가 맞닿아 있는지 알아차리기",
@@ -1669,8 +1669,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-jaw-habits-04.png",
-          "alt": "한국인 여성이 식사 음식을 작게 나누는 연출 사진",
-          "caption": "음식을 작게 나눠 먹는 장면의 연출 이미지입니다."
+          "alt": "한국인 여성이 식사 음식을 작게 나누는 사진",
+          "caption": ""
         },
         "bookingNote": "미용 관리 범위를 상담하고 싶다면 홈페이지 상단의 네이버 예약을 이용해 주세요."
       },
@@ -1705,8 +1705,8 @@ export const blogPosts: BlogPost[] = [
   "date": "2026.12.01",
   "readTime": "5분",
   "image": "/images/blog-2026-12-01-fifties-face-care-01.png",
-  "imageAlt": "거울 앞에서 피부와 얼굴선을 살피는 50대 한국인 여성의 연출 사진",
-  "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+  "imageAlt": "거울 앞에서 피부와 얼굴선을 살피는 50대 한국인 여성",
+  "imageCaption": "",
   "preserveImageRatio": true,
   "intro": [
     "거울 속 얼굴선이 평소와 달라 보이는 날, 곧바로 처짐이나 나이 때문이라고 단정하기는 어렵습니다. 겨울의 건조함, 표정, 사진을 찍은 조건도 함께 살펴볼 필요가 있습니다.",
@@ -1726,8 +1726,8 @@ export const blogPosts: BlogPost[] = [
       ],
       "inlineImage": {
         "src": "/images/blog-2026-12-01-fifties-face-care-03.png",
-        "alt": "볼에 보습제를 조심스럽게 바르는 50대 한국인 여성의 연출 사진",
-        "caption": "피부가 편안한지 확인하는 생활 장면의 연출 이미지입니다."
+        "alt": "볼에 보습제를 조심스럽게 바르는 50대 한국인 여성",
+        "caption": ""
       }
     },
     {
@@ -1743,8 +1743,8 @@ export const blogPosts: BlogPost[] = [
       ],
       "inlineImage": {
         "src": "/images/blog-2026-12-01-fifties-face-care-04.png",
-        "alt": "겨울 외출 전 자외선 차단을 준비하는 50대 한국인 여성의 연출 사진",
-        "caption": "겨울 외출 준비를 설명하는 연출 이미지입니다."
+        "alt": "겨울 외출 전 자외선 차단을 준비하는 50대 한국인 여성",
+        "caption": ""
       }
     },
     {
@@ -1760,8 +1760,8 @@ export const blogPosts: BlogPost[] = [
       ],
       "inlineImage": {
         "src": "/images/blog-2026-12-01-fifties-face-care-05.png",
-        "alt": "집에서 화면 일을 멈추고 목과 어깨를 편안히 쉬는 50대 한국인 여성의 연출 사진",
-        "caption": "일상에서 어깨 힘을 쉬는 장면의 연출 이미지입니다."
+        "alt": "집에서 화면 일을 멈추고 목과 어깨를 편안히 쉬는 50대 한국인 여성",
+        "caption": ""
       },
       "bookingNote": "미용 관리 상담을 원하시면 홈페이지 상단의 네이버 예약을 이용해 주세요."
     },
@@ -1796,8 +1796,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.01",
     "readTime": "5분",
     "image": "/images/blog-2026-12-01-weight-change-face-01.png",
-    "imageAlt": "거울 앞에서 볼의 피부 상태를 살피는 한국인 여성의 연출 사진",
-    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "거울 앞에서 볼의 피부 상태를 살피는 한국인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "체중이 달라진 뒤 거울 속 볼과 턱선이 낯설게 보일 때가 있어요. 얼굴이 조금 홀쭉해 보이거나 피부가 당기는 느낌을 모두 같은 원인으로 묶을 수는 없습니다. 체중 변화의 속도, 피부 상태, 사진 조건을 나눠 살펴보는 것부터 시작해 보세요.",
@@ -1817,8 +1817,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-weight-change-face-02.png",
-          "alt": "집에서 피부 상태와 일상 변화를 노트에 기록하는 한국인 여성의 연출 사진",
-          "caption": "기록하는 생활 장면의 연출 이미지입니다."
+          "alt": "집에서 피부 상태와 일상 변화를 노트에 기록하는 한국인 여성",
+          "caption": ""
         }
       },
       {
@@ -1834,8 +1834,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-weight-change-face-03.png",
-          "alt": "집에서 일상 식사를 준비하는 한국인 여성의 연출 사진",
-          "caption": "균형 잡힌 일상 식사를 떠올리기 위한 연출 이미지입니다."
+          "alt": "집에서 일상 식사를 준비하는 한국인 여성",
+          "caption": ""
         }
       },
       {
@@ -1846,8 +1846,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-weight-change-face-04.png",
-          "alt": "집에서 볼에 보습제를 가볍게 바르는 한국인 여성의 연출 사진",
-          "caption": "피부에 부담을 줄이는 생활 장면의 연출 이미지입니다."
+          "alt": "집에서 볼에 보습제를 가볍게 바르는 한국인 여성",
+          "caption": ""
         },
         "bookingNote": "미용 관리 범위를 상담하고 싶다면 홈페이지 상단의 네이버 예약을 이용해 주세요."
       },
@@ -1859,8 +1859,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-weight-change-face-05.png",
-          "alt": "겨울 거리에서 편안하게 걷는 한국인 여성의 연출 사진",
-          "caption": "일상 컨디션을 살피는 장면의 연출 이미지입니다."
+          "alt": "겨울 거리에서 편안하게 걷는 한국인 여성",
+          "caption": ""
         }
       },
       {
@@ -1894,8 +1894,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.01",
     "readTime": "5분",
     "image": "/images/blog-2026-12-01-face-care-day-01.png",
-    "imageAlt": "집에서 피부 상태를 살피는 한국인 성인 여성의 연출 사진",
-    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "집에서 피부 상태를 살피는 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "얼굴윤곽관리를 받고 집에 돌아온 날, 평소처럼 세안하고 화장해도 될까요? 운동은 어떻게 하면 좋을까요? 답은 하나의 시계나 금지 목록보다 받은 관리의 내용과 지금 피부가 편안한지에 달려 있습니다.",
@@ -1915,8 +1915,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-face-care-day-06.png",
-          "alt": "집에서 피부 상태를 기록하며 상담 질문을 생각하는 한국인 성인 여성의 연출 사진",
-          "caption": "피부 반응을 기록하고 물어볼 점을 생각하는 연출 이미지입니다."
+          "alt": "집에서 피부 상태를 기록하며 상담 질문을 생각하는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -1932,8 +1932,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-face-care-day-02.png",
-          "alt": "화장 도구 옆에서 피부를 살피는 한국인 성인 여성의 연출 사진",
-          "caption": "화장 전 피부가 편안한지 확인하는 연출 이미지입니다."
+          "alt": "화장 도구 옆에서 피부를 살피는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -1944,8 +1944,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-face-care-day-03.png",
-          "alt": "집에서 미지근한 물로 세안하는 한국인 성인 여성의 연출 사진",
-          "caption": "손끝으로 순하게 세안하는 연출 이미지입니다."
+          "alt": "집에서 미지근한 물로 세안하는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -1956,8 +1956,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-face-care-day-05.png",
-          "alt": "겨울 동네를 편안히 걷는 한국인 성인 여성의 연출 사진",
-          "caption": "가벼운 움직임을 보여 주는 연출 이미지입니다."
+          "alt": "겨울 동네를 편안히 걷는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2000,8 +2000,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.01",
     "readTime": "4분",
     "image": "/images/blog-2026-12-01-postpartum-hair-01.png",
-    "imageAlt": "욕실에서 빗에 묻은 머리카락을 살펴보는 한국인 성인 여성의 연출 사진",
-    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "욕실에서 빗에 묻은 머리카락을 살펴보는 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "출산 뒤 몇 달이 지나 머리를 감거나 빗을 때 빠지는 머리카락이 눈에 띄게 늘면 걱정이 커집니다. 12월처럼 찬 공기와 난방이 겹치는 시기에는 두피 당김과 가려움까지 더해져 탈모가 심해졌다고 느끼기 쉽습니다.",
@@ -2036,8 +2036,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-postpartum-hair-02.png",
-          "alt": "세면대에서 손가락 끝으로 두피를 감는 한국인 성인 여성의 연출 사진",
-          "caption": "손끝으로 부드럽게 세정하는 장면을 보여 주는 연출 이미지입니다."
+          "alt": "세면대에서 손가락 끝으로 두피를 감는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2048,8 +2048,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-postpartum-hair-03.png",
-          "alt": "수건을 어깨에 두르고 드라이어로 두피를 말리는 한국인 성인 여성의 연출 사진",
-          "caption": "두피부터 말리는 생활 장면을 설명하는 연출 이미지입니다."
+          "alt": "수건을 어깨에 두르고 드라이어로 두피를 말리는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2060,8 +2060,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-01-postpartum-hair-04.png",
-          "alt": "거실 소파에서 목 뒤를 가볍게 누르며 쉬는 한국인 성인 여성의 연출 사진",
-          "caption": "목과 어깨를 쉬게 하는 장면을 보여 주는 연출 이미지입니다."
+          "alt": "거실 소파에서 목 뒤를 가볍게 누르며 쉬는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2098,8 +2098,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.02",
     "readTime": "4분",
     "image": "/images/blog-2026-12-02-postpartum-joint-01.png",
-    "imageAlt": "창가 소파에 앉아 한 손으로 다른 손목을 감싸 쥔 한국인 성인 여성의 연출 사진",
-    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "창가 소파에 앉아 한 손으로 다른 손목을 감싸 쥔 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "아기를 안아 올릴 때 손목이 시큰하거나, 바닥에서 일어날 때 무릎이 시리다는 고민은 출산 후 자주 듣는 이야기입니다. 기온이 내려가는 12월에는 같은 불편도 더 또렷하게 느껴질 수 있습니다.",
@@ -2133,8 +2133,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-postpartum-joint-03.png",
-          "alt": "소파에서 수유 쿠션 위에 팔을 내려놓고 책을 읽는 한국인 성인 여성의 연출 사진",
-          "caption": "팔뚝을 쿠션에 내려놓아 손목이 꺾이지 않게 하는 자세를 보여 주는 연출 이미지입니다."
+          "alt": "소파에서 수유 쿠션 위에 팔을 내려놓고 책을 읽는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2144,8 +2144,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-postpartum-joint-02.png",
-          "alt": "고무장갑을 끼고 따뜻한 물로 설거지하는 한국인 성인 여성의 연출 사진",
-          "caption": "찬물 대신 따뜻한 물과 고무장갑을 쓰는 장면을 설명하는 연출 이미지입니다."
+          "alt": "고무장갑을 끼고 따뜻한 물로 설거지하는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2155,8 +2155,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-postpartum-joint-04.png",
-          "alt": "방석에 앉아 무릎 담요를 덮고 따뜻한 차를 든 한국인 성인 여성의 뒷모습 연출 사진",
-          "caption": "무릎을 따뜻하게 덮고 쉬는 장면을 보여 주는 연출 이미지입니다."
+          "alt": "방석에 앉아 무릎 담요를 덮고 따뜻한 차를 든 한국인 성인 여성의 뒷모습 사진",
+          "caption": ""
         }
       },
       {
@@ -2198,8 +2198,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.02",
     "readTime": "5분",
     "image": "/images/blog-2026-12-02-postpartum-one-year-01.png",
-    "imageAlt": "집에서 노트와 차를 앞에 두고 일상을 돌아보는 한국인 성인 여성의 연출 사진",
-    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "집에서 노트와 차를 앞에 두고 일상을 돌아보는 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "출산 후 1년이 지나서야 자신의 몸을 돌볼 여유가 생겼다면, 산후관리를 시작하기에 늦은 걸까요? 출산 시점만으로 가능 여부를 결정하기보다 지금의 건강 상태와 생활 속 불편함을 먼저 살피는 편이 좋습니다.",
@@ -2214,8 +2214,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-postpartum-one-year-03.png",
-          "alt": "집 거울 앞에서 자세를 차분히 살피는 한국인 성인 여성의 연출 사진",
-          "caption": "자세를 살피는 장면의 연출 이미지입니다."
+          "alt": "집 거울 앞에서 자세를 차분히 살피는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2226,8 +2226,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-postpartum-one-year-04.png",
-          "alt": "집에서 상담 질문을 노트에 적는 한국인 성인 여성의 연출 사진",
-          "caption": "상담 질문을 정리하는 연출 이미지입니다."
+          "alt": "집에서 상담 질문을 노트에 적는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2238,8 +2238,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-postpartum-one-year-02.png",
-          "alt": "집 소파에 앉아 어깨를 편하게 쉬는 한국인 성인 여성의 연출 사진",
-          "caption": "잠깐 쉬는 일상을 담은 연출 이미지입니다."
+          "alt": "집 소파에 앉아 어깨를 편하게 쉬는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2250,8 +2250,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-postpartum-one-year-05.png",
-          "alt": "겨울 동네 길을 편안히 걷는 한국인 성인 여성의 연출 사진",
-          "caption": "가벼운 일상 움직임을 보여 주는 연출 이미지입니다."
+          "alt": "겨울 동네 길을 편안히 걷는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2285,8 +2285,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.02",
     "readTime": "5분",
     "image": "/images/blog-2026-12-02-sensitive-face-01.png",
-    "imageAlt": "집 거울 앞에서 볼의 피부 상태를 살피는 한국인 성인 여성의 연출 사진",
-    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "집 거울 앞에서 볼의 피부 상태를 살피는 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "얼굴선이 신경 쓰여도 피부가 쉽게 따갑고 붉어지는 날에는 손 관리가 부담스러울 수 있습니다. ‘민감성 피부’라는 말만으로 관리 가능 여부를 단정하지 말고, 현재의 피부 반응과 최근 제품 사용을 먼저 살펴보는 것이 좋습니다.",
@@ -2301,8 +2301,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-sensitive-face-03.png",
-          "alt": "집에서 부드러운 수건을 곁에 두고 피부를 쉬게 하는 한국인 성인 여성의 연출 사진",
-          "caption": "피부를 문지르지 않고 쉬게 하는 연출 이미지입니다."
+          "alt": "집에서 부드러운 수건을 곁에 두고 피부를 쉬게 하는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2319,8 +2319,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-sensitive-face-04.png",
-          "alt": "피부 반응과 사용 제품을 노트에 적는 한국인 성인 여성의 연출 사진",
-          "caption": "상담 전 질문을 정리하는 연출 이미지입니다."
+          "alt": "피부 반응과 사용 제품을 노트에 적는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2331,8 +2331,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-sensitive-face-02.png",
-          "alt": "평소 쓰는 화장품 용기를 살펴보는 한국인 성인 여성의 연출 사진",
-          "caption": "사용 제품을 확인하는 연출 이미지입니다."
+          "alt": "평소 쓰는 화장품 용기를 살펴보는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2343,8 +2343,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-sensitive-face-05.png",
-          "alt": "집에서 보습제를 소량 바르는 한국인 성인 여성의 연출 사진",
-          "caption": "익숙한 보습을 살피는 연출 이미지입니다."
+          "alt": "집에서 보습제를 소량 바르는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2378,8 +2378,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.02",
     "readTime": "5분",
     "image": "/images/blog-2026-12-02-sleep-face-01.png",
-    "imageAlt": "늦은 업무 뒤 집 책상에서 쉬는 한국인 성인 여성의 연출 사진",
-    "imageCaption": "글 이해를 돕는 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "늦은 업무 뒤 집 책상에서 쉬는 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "야근이 이어진 주간에는 아침 거울 속 얼굴이 낯설게 느껴질 수 있습니다. 하지만 눈가나 턱선의 변화를 수면 부족 한 가지 이유로 단정할 수는 없습니다. 사진의 조명과 각도, 피부 반응, 다른 건강 상태도 함께 살펴야 합니다.",
@@ -2394,8 +2394,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-sleep-face-04.png",
-          "alt": "아침 집 창가에서 현재 얼굴 상태를 살피는 한국인 성인 여성의 연출 사진",
-          "caption": "아침 상태를 살펴보는 연출 이미지입니다."
+          "alt": "아침 집 창가에서 현재 얼굴 상태를 살피는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2412,8 +2412,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-sleep-face-02.png",
-          "alt": "집 책상에서 수면과 피부 상태를 노트에 적는 한국인 성인 여성의 연출 사진",
-          "caption": "상담 전 메모를 준비하는 연출 이미지입니다."
+          "alt": "집 책상에서 수면과 피부 상태를 노트에 적는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2424,8 +2424,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-sleep-face-03.png",
-          "alt": "집에서 자세를 바꾸고 어깨를 편하게 쉬는 한국인 성인 여성의 연출 사진",
-          "caption": "무리하지 않고 자세를 바꾸는 연출 이미지입니다."
+          "alt": "집에서 자세를 바꾸고 어깨를 편하게 쉬는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2436,8 +2436,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-sleep-face-05.png",
-          "alt": "저녁 집에서 휴대전화를 내려놓고 휴식하는 한국인 성인 여성의 연출 사진",
-          "caption": "쉬는 시간을 마련하는 연출 이미지입니다."
+          "alt": "저녁 집에서 휴대전화를 내려놓고 휴식하는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2472,8 +2472,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.02",
     "readTime": "5분",
     "image": "/images/blog-2026-12-02-profile-photo-01.png",
-    "imageAlt": "집에서 프로필 촬영 일정을 살피는 한국인 성인 여성의 연출 사진",
-    "imageCaption": "글 이해를 돕는 AI 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "집에서 프로필 촬영 일정을 살피는 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "증명사진이나 프로필 촬영일이 잡히면 작은 피부 변화도 평소보다 크게 신경 쓰일 수 있습니다. 하지만 촬영 직전에 처음 해 보는 강한 관리를 더한다고 원하는 사진이 보장되는 것은 아닙니다.",
@@ -2493,8 +2493,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-profile-photo-02.png",
-          "alt": "집 거울 앞에서 피부 상태를 확인하는 한국인 성인 여성의 연출 사진",
-          "caption": "현재 피부 반응을 살펴보는 AI 연출 이미지입니다."
+          "alt": "집 거울 앞에서 피부 상태를 확인하는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2505,8 +2505,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-profile-photo-03.png",
-          "alt": "프로필 촬영을 앞두고 집에서 옷을 고르는 한국인 성인 여성의 연출 사진",
-          "caption": "촬영 준비를 설명하기 위한 AI 연출 이미지입니다."
+          "alt": "프로필 촬영을 앞두고 집에서 옷을 고르는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2517,8 +2517,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-profile-photo-05.png",
-          "alt": "촬영 전 집에서 평소 쓰던 보습 제품을 살피는 한국인 성인 여성의 연출 사진",
-          "caption": "평소 루틴을 유지하는 장면의 AI 연출 이미지입니다."
+          "alt": "촬영 전 집에서 평소 쓰던 보습 제품을 살피는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2529,8 +2529,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-profile-photo-04.png",
-          "alt": "창가에서 편안한 표정을 연습하는 한국인 성인 여성의 연출 사진",
-          "caption": "편안한 표정을 살피는 AI 연출 이미지입니다."
+          "alt": "창가에서 편안한 표정을 연습하는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2564,8 +2564,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.02",
     "readTime": "5분",
     "image": "/images/blog-2026-12-02-cycle-comfort-01.png",
-    "imageAlt": "집에서 월경 주기와 컨디션을 달력에 적는 한국인 성인 여성의 연출 사진",
-    "imageCaption": "글 이해를 돕는 AI 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "집에서 월경 주기와 컨디션을 달력에 적는 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "생리 전에는 얼굴이 부어 보인다거나 평소와 다른 느낌이 든다고 이야기하는 분이 있습니다. 월경 전 팽만감과 피부·수면 변화는 경험할 수 있지만, 한 장의 사진만으로 그 원인을 주기 탓으로 단정할 수는 없습니다.",
@@ -2585,8 +2585,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-cycle-comfort-02.png",
-          "alt": "집 거울 앞에서 얼굴 피부 상태를 살피는 한국인 성인 여성의 연출 사진",
-          "caption": "현재 피부 느낌을 살피는 AI 연출 이미지입니다."
+          "alt": "집 거울 앞에서 얼굴 피부 상태를 살피는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2597,8 +2597,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-cycle-comfort-03.png",
-          "alt": "집 식탁에서 식사와 물을 챙기는 한국인 성인 여성의 연출 사진",
-          "caption": "일상 식사와 수분을 설명하는 AI 연출 이미지입니다."
+          "alt": "집 식탁에서 식사와 물을 챙기는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2609,8 +2609,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-cycle-comfort-04.png",
-          "alt": "초겨울 동네 공원에서 편안하게 걷는 한국인 성인 여성의 연출 사진",
-          "caption": "무리 없는 일상 움직임의 AI 연출 이미지입니다."
+          "alt": "초겨울 동네 공원에서 편안하게 걷는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2621,8 +2621,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-cycle-comfort-05.png",
-          "alt": "집에서 담요를 덮고 쉬는 한국인 성인 여성의 연출 사진",
-          "caption": "몸 상태를 살피며 쉬는 AI 연출 이미지입니다."
+          "alt": "집에서 담요를 덮고 쉬는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2657,8 +2657,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.02",
     "readTime": "4분",
     "image": "/images/blog-2026-12-02-pregnancy-leg-cramp-01.png",
-    "imageAlt": "겨울밤 침실에서 침대에 앉아 종아리를 감싸 쥔 한국인 성인 임신부의 연출 사진",
-    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "겨울밤 침실에서 침대에 앉아 종아리를 감싸 쥔 한국인 성인 임신부",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "새벽에 종아리가 갑자기 단단하게 굳어 잠에서 깨는 일은 임신 중 자주 듣는 불편입니다. 해가 짧고 밤이 긴 12월에는 누워 있는 시간이 길어 이 불편이 더 크게 느껴질 수 있습니다.",
@@ -2673,8 +2673,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-pregnancy-leg-cramp-02.png",
-          "alt": "침대에 앉아 수건을 발에 걸고 종아리를 늘리는 한국인 성인 임신부의 연출 사진",
-          "caption": "발끝을 몸 쪽으로 당겨 종아리를 늘리는 동작의 연출 이미지입니다."
+          "alt": "침대에 앉아 수건을 발에 걸고 종아리를 늘리는 한국인 성인 임신부",
+          "caption": ""
         }
       },
       {
@@ -2696,8 +2696,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-pregnancy-leg-cramp-03.png",
-          "alt": "겨울 저녁 소파에서 다리를 쿠션 위에 올리고 쉬는 한국인 성인 임신부의 연출 사진",
-          "caption": "다리를 올리고 쉬는 모습의 연출 이미지입니다."
+          "alt": "겨울 저녁 소파에서 다리를 쿠션 위에 올리고 쉬는 한국인 성인 임신부",
+          "caption": ""
         }
       },
       {
@@ -2708,8 +2708,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-02-pregnancy-leg-cramp-04.png",
-          "alt": "소파에 앉아 수첩에 수면과 컨디션을 적는 한국인 성인 임신부의 연출 사진",
-          "caption": "증상과 수면을 기록하는 모습의 연출 이미지입니다."
+          "alt": "소파에 앉아 수첩에 수면과 컨디션을 적는 한국인 성인 임신부",
+          "caption": ""
         }
       },
       {
@@ -2744,8 +2744,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.03",
     "readTime": "5분",
     "image": "/images/blog-2026-12-03-phone-posture-01.png",
-    "imageAlt": "소파에서 고개를 깊이 숙이고 휴대폰을 보는 한국인 성인 여성의 연출 사진",
-    "imageCaption": "내용을 설명하기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "소파에서 고개를 깊이 숙이고 휴대폰을 보는 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "추운 날이 이어지면 집 안에서 휴대폰을 보는 시간이 길어지기 쉽습니다. 무릎 위에 화면을 두고 보다 보면 고개는 생각보다 깊이 숙여지고, 턱 밑은 접힌 채로 오래 머뭅니다.",
@@ -2760,8 +2760,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-phone-posture-02.png",
-          "alt": "식탁에 팔꿈치를 받치고 휴대폰을 눈높이로 들어 보는 한국인 성인 여성의 연출 사진",
-          "caption": "화면을 눈높이 가까이 올려 보는 모습의 연출 이미지입니다."
+          "alt": "식탁에 팔꿈치를 받치고 휴대폰을 눈높이로 들어 보는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2783,8 +2783,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-phone-posture-03.png",
-          "alt": "창가에 서서 턱을 살짝 당기고 목 뒤를 늘이는 한국인 성인 여성의 연출 사진",
-          "caption": "목 뒤를 길게 늘이는 동작의 연출 이미지입니다."
+          "alt": "창가에 서서 턱을 살짝 당기고 목 뒤를 늘이는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2794,8 +2794,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-phone-posture-04.png",
-          "alt": "저녁 침대에서 휴대폰을 협탁에 내려놓는 한국인 성인 여성의 연출 사진",
-          "caption": "잠들기 전 휴대폰을 내려놓는 모습의 연출 이미지입니다."
+          "alt": "저녁 침대에서 휴대폰을 협탁에 내려놓는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2806,8 +2806,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-phone-posture-05.png",
-          "alt": "집 거울 앞에서 옆으로 서서 목선을 살피는 한국인 성인 여성의 연출 사진",
-          "caption": "거울로 옆모습 자세를 살피는 연출 이미지입니다."
+          "alt": "집 거울 앞에서 옆으로 서서 목선을 살피는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2846,12 +2846,12 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.03",
     "readTime": "5분",
     "image": "/images/blog-2026-12-03-consultation-questions-01.png",
-    "imageAlt": "집에서 얼굴관리 상담 질문을 수첩에 적는 한국인 성인 여성의 연출 사진",
-    "imageCaption": "질문을 준비하는 연출 이미지입니다. 실제 고객·원장·관리실 사진이 아닙니다.",
+    "imageAlt": "집에서 얼굴관리 상담 질문을 수첩에 적는 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "얼굴윤곽관리를 처음 알아볼 때는 관리실의 설명을 듣는 것만큼 내 상태에 맞는 질문을 하는 일도 중요합니다. 같은 이름의 프로그램이라도 포함 범위와 시간, 상담 방식은 다를 수 있습니다.",
-      "상담 전에 다섯 가지를 적어 두면 서두르지 않고 선택할 수 있습니다. 아래 사진은 설명을 위한 연출 장면으로, 실제 고객이나 자연미 관리실의 모습이 아닙니다."
+      "상담 전에 다섯 가지를 적어 두면 서두르지 않고 선택할 수 있습니다."
     ],
     "sections": [
       {
@@ -2862,8 +2862,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-consultation-questions-02.png",
-          "alt": "집 거울 앞에서 얼굴 피부 상태를 살피는 한국인 성인 여성의 연출 사진",
-          "caption": "현재 상태를 살펴보는 연출 이미지입니다."
+          "alt": "집 거울 앞에서 얼굴 피부 상태를 살피는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2874,8 +2874,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-consultation-questions-03.png",
-          "alt": "창가에서 빈 질문지를 보며 관리 범위를 정리하는 한국인 성인 여성의 연출 사진",
-          "caption": "관리 범위를 질문으로 정리하는 연출 이미지입니다."
+          "alt": "창가에서 빈 질문지를 보며 관리 범위를 정리하는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2886,8 +2886,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-consultation-questions-04.png",
-          "alt": "집에서 관리 상담 질문을 차분히 확인하는 한국인 성인 여성의 연출 사진",
-          "caption": "편안한 관리 강도를 생각해 보는 연출 이미지입니다."
+          "alt": "집에서 관리 상담 질문을 차분히 확인하는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2905,8 +2905,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-consultation-questions-05.png",
-          "alt": "집 책상에서 빈 일정표와 휴대전화를 살피는 한국인 성인 여성의 연출 사진",
-          "caption": "일정과 조건을 확인하는 연출 이미지입니다."
+          "alt": "집 책상에서 빈 일정표와 휴대전화를 살피는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -2942,8 +2942,8 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.03",
     "readTime": "4분",
     "image": "/images/blog-2026-12-03-pregnancy-back-pain-01.png",
-    "imageAlt": "눈 내린 창밖을 보며 한 손으로 허리를 받치고 선 한국인 성인 임신부의 뒷모습 연출 사진",
-    "imageCaption": "글 이해를 돕기 위한 연출 이미지입니다. 실제 고객·원장·관리실 사진은 아닙니다.",
+    "imageAlt": "눈 내린 창밖을 보며 한 손으로 허리를 받치고 선 한국인 성인 임신부의 뒷모습 사진",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "배가 눈에 띄게 나오기 시작하는 임신 중기에는 낮에는 괜찮다가 저녁이 되면 허리가 묵직해진다는 이야기를 자주 듣습니다. 바깥 활동이 줄고 앉아 있는 시간이 길어지는 12월에는 그 불편이 더 크게 느껴질 수 있습니다.",
@@ -2964,8 +2964,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-pregnancy-back-pain-02.png",
-          "alt": "허리 뒤에 쿠션을 두고 식탁 의자에 바르게 앉아 태블릿을 보는 한국인 성인 임신부의 연출 사진",
-          "caption": "허리 뒤에 쿠션을 받치고 앉는 모습의 연출 이미지입니다."
+          "alt": "허리 뒤에 쿠션을 두고 식탁 의자에 바르게 앉아 태블릿을 보는 한국인 성인 임신부",
+          "caption": ""
         }
       },
       {
@@ -2981,8 +2981,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-pregnancy-back-pain-03.png",
-          "alt": "무릎을 굽혀 빨래 바구니를 드는 한국인 성인 임신부의 연출 사진",
-          "caption": "무릎을 굽혀 물건을 드는 모습의 연출 이미지입니다."
+          "alt": "무릎을 굽혀 빨래 바구니를 드는 한국인 성인 임신부",
+          "caption": ""
         }
       },
       {
@@ -2992,8 +2992,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-pregnancy-back-pain-04.png",
-          "alt": "무릎 사이와 배 아래에 쿠션을 두고 옆으로 누워 쉬는 한국인 성인 임신부의 뒷모습 연출 사진",
-          "caption": "옆으로 누워 쿠션을 받친 모습의 연출 이미지입니다."
+          "alt": "무릎 사이와 배 아래에 쿠션을 두고 옆으로 누워 쉬는 한국인 성인 임신부의 뒷모습 사진",
+          "caption": ""
         }
       },
       {
@@ -3016,8 +3016,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-pregnancy-back-pain-05.png",
-          "alt": "소파에 앉아 수첩에 몸 상태를 적는 한국인 성인 임신부의 연출 사진",
-          "caption": "몸 상태를 기록하는 모습의 연출 이미지입니다."
+          "alt": "소파에 앉아 수첩에 몸 상태를 적는 한국인 성인 임신부",
+          "caption": ""
         }
       },
       {
@@ -3052,12 +3052,12 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.03",
     "readTime": "5분",
     "image": "/images/blog-2026-12-03-gua-sha-roller-01.png",
-    "imageAlt": "집에서 매끈한 괄사 도구와 수건을 살펴보는 한국인 성인 여성의 연출 사진",
-    "imageCaption": "도구를 사용하기 전 준비 장면을 담은 연출 이미지입니다. 실제 고객·원장·관리실 사진이 아닙니다.",
+    "imageAlt": "집에서 매끈한 괄사 도구와 수건을 살펴보는 한국인 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "괄사나 롤러를 찾는 이유는 다양합니다. 다만 도구의 종류보다 오늘 피부가 건조하거나 따가운지, 접촉에 예민한 상태인지를 먼저 살펴야 합니다. 화장대 앞에서 무작정 횟수를 늘리기보다 피부 반응을 기준으로 정하는 편이 좋습니다.",
-      "이 글의 사진은 설명을 위한 연출 장면으로 실제 고객이나 자연미 피부바디 관리실의 모습이 아닙니다. 얼굴 마사지 도구는 미용·편안함의 보조 수단일 뿐, 얼굴 뼈나 지방을 바꾸는 치료가 아닙니다."
+      "얼굴 마사지 도구는 미용·편안함의 보조 수단일 뿐, 얼굴 뼈나 지방을 바꾸는 치료가 아닙니다."
     ],
     "sections": [
       {
@@ -3068,8 +3068,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-gua-sha-roller-02.png",
-          "alt": "집 욕실에서 얼굴 롤러를 세척하는 한국인 성인 여성의 연출 사진",
-          "caption": "도구를 깨끗하게 관리하는 연출 이미지입니다."
+          "alt": "집 욕실에서 얼굴 롤러를 세척하는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -3080,8 +3080,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-gua-sha-roller-03.png",
-          "alt": "집에서 얼굴에 보습제를 가볍게 바르는 한국인 성인 여성의 연출 사진",
-          "caption": "피부를 당기지 않도록 준비하는 연출 이미지입니다."
+          "alt": "집에서 얼굴에 보습제를 가볍게 바르는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -3092,8 +3092,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-gua-sha-roller-04.png",
-          "alt": "집에서 작은 얼굴 롤러를 가볍게 대는 한국인 성인 여성의 연출 사진",
-          "caption": "강한 압력 없이 살피는 장면의 연출 이미지입니다."
+          "alt": "집에서 작은 얼굴 롤러를 가볍게 대는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -3104,8 +3104,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-03-gua-sha-roller-05.png",
-          "alt": "집에서 사용한 롤러를 수건 위에 놓고 피부 상태를 살피는 한국인 성인 여성의 연출 사진",
-          "caption": "사용을 마치고 피부 편안함을 확인하는 연출 이미지입니다."
+          "alt": "집에서 사용한 롤러를 수건 위에 놓고 피부 상태를 살피는 한국인 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -3142,12 +3142,12 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.05",
     "readTime": "5분",
     "image": "/images/blog-2026-12-05-pillow-neck-comfort-01.png",
-    "imageAlt": "침실에서 두 베개를 비교하는 한국인 성인 여성 한 명의 연출 사진",
-    "imageCaption": "베개를 비교하는 연출 이미지입니다. 실제 고객·원장·관리실 사진이 아닙니다.",
+    "imageAlt": "침실에서 두 베개를 비교하는 한국인 성인 여성 한 명",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "아침 거울에서 얼굴선이 달라 보였다고 바로 베개를 원인으로 정할 수는 없습니다. 수면 시간과 컨디션, 피부 상태도 함께 달라지기 때문입니다. 베개를 새로 사기 전에 밤새 목이 편했는지부터 살펴보는 편이 현실적입니다.",
-      "아래 사진은 설명을 위한 연출 장면으로 실제 고객이나 자연미 피부바디 관리실의 모습이 아닙니다. 베개 높이는 얼굴뼈나 얼굴 비대칭을 고치는 방법이 아닙니다."
+      "베개 높이는 얼굴뼈나 얼굴 비대칭을 고치는 방법이 아닙니다."
     ],
     "sections": [
       {
@@ -3158,8 +3158,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-05-pillow-neck-comfort-02.png",
-          "alt": "베개를 베고 옆으로 누운 한국인 성인 여성 한 명의 연출 사진",
-          "caption": "옆으로 누웠을 때 목의 편안함을 살피는 연출 이미지입니다."
+          "alt": "베개를 베고 옆으로 누운 한국인 성인 여성 한 명",
+          "caption": ""
         }
       },
       {
@@ -3170,8 +3170,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-05-pillow-neck-comfort-03.png",
-          "alt": "베개로 목을 받치고 바로 누운 한국인 성인 여성 한 명의 연출 사진",
-          "caption": "목의 지지감을 살피는 연출 이미지입니다."
+          "alt": "베개로 목을 받치고 바로 누운 한국인 성인 여성 한 명",
+          "caption": ""
         }
       },
       {
@@ -3182,8 +3182,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-05-pillow-neck-comfort-04.png",
-          "alt": "침대에서 베개와 수건을 정돈하는 한국인 성인 여성 한 명의 연출 사진",
-          "caption": "현재 베개의 높이를 점검하는 연출 이미지입니다."
+          "alt": "침대에서 베개와 수건을 정돈하는 한국인 성인 여성 한 명",
+          "caption": ""
         }
       },
       {
@@ -3194,8 +3194,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-05-pillow-neck-comfort-05.png",
-          "alt": "아침 창가에서 피부 상태를 메모하는 한국인 성인 여성 한 명의 연출 사진",
-          "caption": "아침 상태를 차분히 기록하는 연출 이미지입니다."
+          "alt": "아침 창가에서 피부 상태를 메모하는 한국인 성인 여성 한 명",
+          "caption": ""
         }
       },
       {
@@ -3232,12 +3232,12 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.05",
     "readTime": "4분",
     "image": "/images/booking-choice-2026-12-05-01.png",
-    "imageAlt": "휴대전화로 네이버 예약 요청 내역을 확인하는 성인 여성의 연출 이미지",
-    "imageCaption": "예약 요청 확인 장면을 설명하기 위한 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다.",
+    "imageAlt": "휴대전화로 네이버 예약 요청 내역을 확인하는 성인 여성",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "네이버 예약에서 요청을 보낸 뒤에는 바로 방문하기보다 매장의 예약 확정 안내를 먼저 확인해 주세요. 자연미 피부바디는 접수된 예약 요청을 매장에서 확인한 뒤 예약을 확정합니다. 확정까지 걸리는 시간을 약속하지 않으며, 확정 안내 전에는 방문 일정이 최종 확정된 것으로 보지 않습니다.",
-      "이 글은 40분과 90분 중 무엇을 고를지 정하는 선택 가이드가 아닙니다. 이미 예약 요청을 마친 분이 확정 상태를 확인하고 편안하게 방문할 수 있도록 준비 순서만 정리합니다. 아래 사진은 모두 설명을 위한 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+      "이 글은 40분과 90분 중 무엇을 고를지 정하는 선택 가이드가 아닙니다. 이미 예약 요청을 마친 분이 확정 상태를 확인하고 편안하게 방문할 수 있도록 준비 순서만 정리합니다."
     ],
     "sections": [
       {
@@ -3248,8 +3248,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/booking-choice-2026-12-05-02.png",
-          "alt": "휴대전화의 예약 상태를 차분히 확인하는 성인 여성의 연출 이미지",
-          "caption": "예약 확정 상태를 확인하는 장면의 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+          "alt": "휴대전화의 예약 상태를 차분히 확인하는 성인 여성",
+          "caption": ""
         }
       },
       {
@@ -3260,8 +3260,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/booking-choice-2026-12-05-05.png",
-          "alt": "예약한 프로그램명과 방문 일정을 메모하는 성인 여성의 연출 이미지",
-          "caption": "예약 내용을 메모하는 장면의 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+          "alt": "예약한 프로그램명과 방문 일정을 메모하는 성인 여성",
+          "caption": ""
         },
         "points": [
           "약 40분 얼굴윤곽 집중관리: 45,000원",
@@ -3277,8 +3277,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/booking-choice-2026-12-05-06.png",
-          "alt": "방문 전 지도와 주소를 확인하는 성인 여성의 연출 이미지",
-          "caption": "주소와 이동 경로를 확인하는 장면의 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+          "alt": "방문 전 지도와 주소를 확인하는 성인 여성",
+          "caption": ""
         },
         "points": [
           "주소: 대구 수성구 신매로 8길 8-5 1층",
@@ -3294,8 +3294,8 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/booking-choice-2026-12-05-07.png",
-          "alt": "방문 전 가방과 편안한 옷차림을 준비하는 성인 여성의 연출 이미지",
-          "caption": "방문 준비 장면의 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+          "alt": "방문 전 가방과 편안한 옷차림을 준비하는 성인 여성",
+          "caption": ""
         },
         "points": [
           "예약 확정 안내 확인하기",
@@ -3322,11 +3322,10 @@ export const blogPosts: BlogPost[] = [
     "date": "2026.12.06",
     "readTime": "4분",
     "image": "/images/blog-2026-12-06-sinmae-thumb-01.png",
-    "imageAlt": "휴대전화로 피부관리실 정보를 비교하는 성인 여성과 예약 전 확인 문구가 들어간 정사각 썸네일 연출 이미지",
+    "imageAlt": "휴대전화로 피부관리실 정보를 비교하는 성인 여성과 예약 전 확인 문구가 들어간 정사각 썸네일 이미지",
     "preserveImageRatio": true,
     "intro": [
-      "대구 신매동에서 피부관리실을 처음 고르는 날에는 사진과 후기가 먼저 눈에 들어옵니다. 하지만 같은 피부관리실이어도 예약 방식, 관리하는 사람, 안내하는 정보의 깊이가 다릅니다. 이 글은 예약 버튼을 누르기 전에 비교해 볼 다섯 가지 기준을 순서대로 정리한 체크리스트입니다.",
-      "아래 사진은 모두 설명을 위한 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+      "대구 신매동에서 피부관리실을 처음 고르는 날에는 사진과 후기가 먼저 눈에 들어옵니다. 하지만 같은 피부관리실이어도 예약 방식, 관리하는 사람, 안내하는 정보의 깊이가 다릅니다. 이 글은 예약 버튼을 누르기 전에 비교해 볼 다섯 가지 기준을 순서대로 정리한 체크리스트입니다."
     ],
     "sections": [
       {
@@ -3336,7 +3335,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-06-sinmae-room-choice-02.png",
-          "alt": "노트북으로 피부관리실 정보를 비교하며 메모하는 성인 여성의 연출 이미지",
+          "alt": "노트북으로 피부관리실 정보를 비교하며 메모하는 성인 여성",
           "caption": ""
         },
         "points": [
@@ -3352,7 +3351,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-06-sinmae-room-choice-03.png",
-          "alt": "창가에서 따뜻한 차를 들고 생각을 정리하는 성인 여성의 연출 이미지",
+          "alt": "창가에서 따뜻한 차를 들고 생각을 정리하는 성인 여성",
           "caption": ""
         },
         "points": [
@@ -3367,7 +3366,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-06-sinmae-room-choice-04.png",
-          "alt": "외출 전 목도리를 두르고 방문을 준비하는 성인 여성의 연출 이미지",
+          "alt": "외출 전 목도리를 두르고 방문을 준비하는 성인 여성",
           "caption": ""
         },
         "faqs": [
@@ -3393,7 +3392,7 @@ export const blogPosts: BlogPost[] = [
         ],
         "inlineImage": {
           "src": "/images/blog-2026-12-06-sinmae-room-choice-05.png",
-          "alt": "따뜻한 차를 들고 차분히 기다리는 성인 여성의 연출 이미지",
+          "alt": "따뜻한 차를 들고 차분히 기다리는 성인 여성",
           "caption": ""
         }
       },
