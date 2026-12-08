@@ -3425,12 +3425,7 @@ export const blogPosts: BlogPost[] = [
       "face-contour-care-first-visit",
       "face-contour-care-schedule"
     ]
-  }
-];
-
-export function getBlogPost(id: string) {
-  return blogPosts.find((post) => post.id === id);
-}
+  },
   {
     "id": "prenatal-massage-timing-doctor-questions-guide",
     "category": "산전관리",
