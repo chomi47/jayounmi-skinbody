@@ -3425,7 +3425,12 @@ export const blogPosts: BlogPost[] = [
       "face-contour-care-first-visit",
       "face-contour-care-schedule"
     ]
-  },
+  }
+];
+
+export function getBlogPost(id: string) {
+  return blogPosts.find((post) => post.id === id);
+}
   {
     "id": "prenatal-massage-timing-doctor-questions-guide",
     "category": "산전관리",
@@ -3435,7 +3440,7 @@ export const blogPosts: BlogPost[] = [
     "readTime": "4분",
     "image": "/images/blog-2026-12-08-prenatal-massage-01.png",
     "imageAlt": "겨울 창가에서 따뜻한 컵을 들고 선 한국인 성인 임신부와 임산부 마사지 문구가 들어간 정사각 썸네일",
-    "imageCaption": "연출 이미지 · 실제 고객·원장·관리실 사진이 아닙니다",
+    "imageCaption": "",
     "preserveImageRatio": true,
     "intro": [
       "임산부 마사지를 알아보다 보면 몇 주부터 받을 수 있는지가 가장 먼저 궁금해집니다. 그런데 같은 주수라도 임신 경과와 그날의 컨디션은 사람마다 다릅니다.",
@@ -3452,7 +3457,7 @@ export const blogPosts: BlogPost[] = [
         "inlineImage": {
           "src": "/images/blog-2026-12-08-prenatal-massage-02.png",
           "alt": "소파에 앉아 탁상 달력과 산모수첩을 살피는 한국인 성인 임신부",
-          "caption": "연출 이미지"
+          "caption": ""
         }
       },
       {
@@ -3469,7 +3474,7 @@ export const blogPosts: BlogPost[] = [
         "inlineImage": {
           "src": "/images/blog-2026-12-08-prenatal-massage-03.png",
           "alt": "책상에서 진료 때 물어볼 질문을 노트에 적는 한국인 성인 임신부",
-          "caption": "연출 이미지"
+          "caption": ""
         }
       },
       {
@@ -3487,7 +3492,7 @@ export const blogPosts: BlogPost[] = [
         "inlineImage": {
           "src": "/images/blog-2026-12-08-prenatal-massage-04.png",
           "alt": "베개와 쿠션으로 배와 무릎을 받치고 옆으로 누워 쉬는 한국인 성인 임신부의 뒷모습",
-          "caption": "연출 이미지"
+          "caption": ""
         }
       },
       {
@@ -3505,7 +3510,7 @@ export const blogPosts: BlogPost[] = [
         "inlineImage": {
           "src": "/images/blog-2026-12-08-prenatal-massage-05.png",
           "alt": "저녁 침대 끝에 앉아 발목과 종아리를 살피는 한국인 성인 임신부",
-          "caption": "연출 이미지"
+          "caption": ""
         }
       },
       {
@@ -3530,8 +3535,7 @@ export const blogPosts: BlogPost[] = [
         "heading": "자연미 피부바디 산전관리 예약",
         "paragraphs": [
           "자연미 피부바디 산전관리는 약 70분, 1회 110,000원입니다. 대구 수성구 신매동 1인 관리실에서 지금 주수와 담당 의료진 안내를 먼저 여쭙고 편안한 자세로 진행합니다.",
-          "예약 페이지: https://booking.naver.com/booking/13/bizes/1741377",
-          "이 글의 사진은 이해를 돕기 위한 연출 이미지이며 실제 고객·원장·관리실 사진이 아닙니다."
+          "예약 페이지: https://booking.naver.com/booking/13/bizes/1741377"
         ],
         "phone": {
           "display": "010-5131-7117",
