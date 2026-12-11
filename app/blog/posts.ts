@@ -4540,6 +4540,95 @@ export const blogPosts: BlogPost[] = [
       "smartphone-posture-neck-angle-jawline-guide",
       "face-contour-self-check"
     ]
+  },
+  {
+    "id": "round-face-cheek-line-skin-first-guide",
+    "category": "얼굴윤곽 관리",
+    "title": "둥근 얼굴형의 볼 옆선, 강한 압박보다 피부 상태를 먼저 봅니다",
+    "summary": "둥근 얼굴형을 결점으로 보지 않고 볼 옆선과 피부 반응, 진료가 먼저인 신호를 나눠 살펴봅니다.",
+    "date": "2026.12.11",
+    "readTime": "4분",
+    "image": "/images/thumbnail_1080.png",
+    "imageAlt": "둥근 얼굴형과 볼 옆선 문구가 들어간 성인 여성의 얼굴 사진",
+    "imageCaption": "",
+    "preserveImageRatio": true,
+    "intro": [
+      "거울 앞에서 볼 옆선이 둥글어 보이면 그 부분을 손으로 밀고 싶을 수 있습니다. 하지만 얼굴형은 고쳐야 할 결점이 아니고, 강하게 누르는 일이 관리의 출발점도 아닙니다.",
+      "자연미 피부바디는 오늘 피부가 편안한지, 어느 순간 옆선이 달라 보이는지부터 묻습니다."
+    ],
+    "sections": [
+      {
+        "heading": "볼 옆선이 달라 보이는 순간을 구분합니다",
+        "paragraphs": [
+          "아침에만 답답한지, 늘 비슷한지, 사진 각도에서만 두드러지는지에 따라 상담에서 들을 이야기가 달라집니다. 뼈 모양이나 지방량이 손 관리로 바뀐다고 설명하지 않습니다.",
+          "같은 얼굴도 표정과 조명, 컨디션에 따라 다르게 보일 수 있습니다. 한 장의 사진만으로 얼굴형이나 관리 효과를 단정하지 않습니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog_02_cheek_neck.png",
+          "alt": "볼과 목의 옆선을 편안하게 살피는 여성",
+          "caption": ""
+        }
+      },
+      {
+        "heading": "강도보다 피부 반응을 먼저 봅니다",
+        "paragraphs": [
+          "볼이나 턱 아래가 붉고 따가운 날에는 누르는 강도를 높이지 않습니다. 손길이 불편하면 멈추거나 다른 범위를 살펴봅니다.",
+          "귀 앞, 턱 아래, 목과 어깨의 편안함도 함께 묻지만 특정 부위가 얼굴형의 원인이라고 단정하지 않습니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog_04_side_jaw.png",
+          "alt": "얼굴 옆선과 턱을 살피는 여성",
+          "caption": ""
+        },
+        "points": [
+          "세안 뒤 따가움이나 당김이 있는지 살펴보기",
+          "아침과 저녁 중 언제 더 불편한지 기록하기",
+          "같은 조명과 각도에서만 사진을 비교하기"
+        ]
+      },
+      {
+        "heading": "집에서 강하게 문지르지 않아도 됩니다",
+        "paragraphs": [
+          "피부가 편안하지 않은 날에는 볼을 밀거나 문지르며 옆선을 확인할 필요가 없습니다. 가볍게 기록한 느낌만으로도 상담에서 이야기할 출발점이 됩니다.",
+          "한쪽만 갑자기 달라졌다면 단순한 얼굴형 고민과 구분해야 합니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog_05_shoulder_back.png",
+          "alt": "목과 어깨를 편안히 둔 여성의 모습",
+          "caption": ""
+        }
+      },
+      {
+        "heading": "얼굴만 할지, 등까지 함께 할지",
+        "paragraphs": [
+          "얼굴윤곽 집중관리는 약 40분 45,000원, 얼굴윤곽 & 등 관리는 약 90분 80,000원입니다.",
+          "등 관리는 꼭 받아야 하는 건 아니지만, 함께 받으면 얼굴만 단독으로 관리할 때보다 얼굴윤곽관리 효과가 훨씬 큽니다. 선택을 강요하지 않고 오늘의 피부와 몸 상태에 맞춰 설명합니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog_07_seated_back.png",
+          "alt": "앉아서 목과 등을 편안히 두는 여성",
+          "caption": ""
+        }
+      },
+      {
+        "heading": "관리보다 진료가 먼저인 신호",
+        "paragraphs": [
+          "얼굴 한쪽이 갑자기 심하게 붓거나 아프고 뜨겁다면 관리보다 진료가 먼저입니다. 입술·혀·목이 갑자기 붓고 숨쉬기 어렵다면 즉시 응급 도움을 받으세요. 자연미 피부바디의 관리는 진단이나 치료가 아닙니다.",
+          "대구 수성구 신매동에서 둥근 얼굴형과 볼 옆선이 고민이라면, 어떤 날 특히 불편한지 1:1 상담에서 들려주세요. 예약: https://booking.naver.com/booking/13/bizes/1741377",
+          "참고: https://www.nhs.uk/conditions/Angioedema · https://medlineplus.gov/ency/article/003105.htm"
+        ],
+        "inlineImage": {
+          "src": "/images/blog_08_gentle_touch.png",
+          "alt": "볼 주변을 부드럽게 살피는 여성",
+          "caption": ""
+        },
+        "bookingNote": "예약: https://booking.naver.com/booking/13/bizes/1741377"
+      }
+    ],
+    "nextPostIds": [
+      "mouth-corner-droop-jaw-neck-tension-guide",
+      "sensitive-skin-face-contour-consultation-guide"
+    ]
   }
 ];
 
