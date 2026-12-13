@@ -4,6 +4,7 @@ export type CareProgram = {
   price: number;
   packagePrice?: number;
   durationMinutes?: number;
+  durationIncludesConsultation?: boolean;
   path: '/face-care' | '/prenatal' | '/postnatal' | '/body-care';
 };
 
@@ -22,6 +23,22 @@ export const CARE_PROGRAMS: CareProgram[] = [
     durationMinutes: 90,
     price: 80000,
     packagePrice: 700000,
+    path: '/body-care',
+  },
+  {
+    name: '등 집중관리',
+    description: '등 한 부위에 집중하는 관리 · 상담·환복 포함',
+    durationMinutes: 60,
+    durationIncludesConsultation: true,
+    price: 55000,
+    path: '/body-care',
+  },
+  {
+    name: '하체 집중관리(종아리 포함)',
+    description: '종아리를 포함한 하체 한 부위에 집중하는 관리 · 상담·환복 포함',
+    durationMinutes: 60,
+    durationIncludesConsultation: true,
+    price: 55000,
     path: '/body-care',
   },
   {
@@ -68,9 +85,10 @@ export function formatProgramPrice(price: number) {
 }
 
 export function formatProgramSummary(program: CareProgram) {
-  const duration = program.durationMinutes ? `약 ${program.durationMinutes}분 · ` : '';
+  const duration = program.durationMinutes ? `${program.durationIncludesConsultation ? '총 소요' : '약'} ${program.durationMinutes}분 · ` : '';
   const single = `1회 ${formatProgramPrice(program.price)}`;
   return program.packagePrice
     ? `${duration}${single} · 10회 ${formatProgramPrice(program.packagePrice)} (회당 ${formatProgramPrice(program.packagePrice / 10)})`
     : `${duration}${single}`;
 }
+
