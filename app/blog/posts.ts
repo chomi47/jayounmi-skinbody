@@ -5520,8 +5520,8 @@ export const blogPosts: BlogPost[] = [
     "summary": "출산 후 우울감이 이어지거나 심해질 때 언제 의료진에게 도움을 받아야 하는지, 일상에서 어떻게 쉬어 갈 수 있는지 정리했습니다.",
     "date": "2026.12.14",
     "readTime": "5분",
-    "image": "/images/blog-2026-12-14-postpartum-rest-thumb.png",
-    "imageAlt": "창가에 앉아 따뜻한 잔을 감싸 쥔 여성의 정사각 썸네일",
+    "image": "/images/blog-2026-12-14-postpartum-rest-03.png",
+    "imageAlt": "창가에 서서 겨울 거리를 바라보는 여성의 뒷모습",
     "preserveImageRatio": true,
     "intro": [
       "출산 뒤 이유 없이 눈물이 나거나 작은 일에도 마음이 흔들린다면, 그것은 엄마가 약해서가 아닙니다. 호르몬 변화와 끊긴 잠, 갑자기 달라진 하루가 한꺼번에 찾아오는 시기이기 때문입니다.",
@@ -5533,12 +5533,7 @@ export const blogPosts: BlogPost[] = [
         "paragraphs": [
           "질병관리청 국가건강정보포털은 출산 직후 며칠 안에 시작되는 가벼운 우울감과 눈물, 감정 기복을 산후 우울감이라 부르고 정상적인 반응으로 설명합니다. 대개 2주 안에 서서히 가라앉습니다.",
           "해가 짧고 실내에 머무는 시간이 긴 겨울에는 하루가 더 길게 느껴질 수 있습니다. 이 시기에는 무언가를 더 하기보다 덜어 내는 쪽이 도움이 됩니다."
-        ],
-        "inlineImage": {
-          "src": "/images/blog-2026-12-14-postpartum-rest-03.png",
-          "alt": "창가에 서서 겨울 거리를 바라보는 여성의 뒷모습",
-          "caption": ""
-        }
+        ]
       },
       {
         "heading": "산후 우울감, 언제 도움을 받아야 할까요?",
