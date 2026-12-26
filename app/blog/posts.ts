@@ -17,6 +17,7 @@ export type BlogPost = {
     heading: string;
     paragraphs: string[];
     inlineImage?: { src: string; alt: string; caption: string };
+    inlineVideo?: { src: string; poster: string; caption: string };
     points?: string[];
     faqs?: { question: string; answer: string }[];
     phone?: { display: string; href: string };
@@ -7851,6 +7852,83 @@ export const blogPosts: BlogPost[] = [
         "inlineImage": {
           "src": "/images/blog-2026-12-26-graduation-mom-face-07.png",
           "alt": "거울 앞에서 트위드 재킷 차림으로 눈가에 손끝을 대고 얼굴을 살피는 여성",
+          "caption": ""
+        },
+        "phone": {
+          "display": "010-5131-7117",
+          "href": "tel:01051317117"
+        },
+        "bookingNote": "얼굴윤곽 집중관리"
+      }
+    ]
+  },
+  {
+    "id": "bori-interview-video",
+    "category": "자연미 이야기",
+    "title": "보리가 대신 말해 주는 자연미 피부바디 이야기",
+    "summary": "관리실 대기 공간에 놀러 온 말티즈 보리가 기자님과 인터뷰를 하는 상상 영상과, 자연미 피부바디를 소개합니다.",
+    "date": "2026.12.26",
+    "readTime": "2분",
+    "image": "/images/blog-2026-12-26-bori-thumb.jpg",
+    "imageAlt": "베레모를 쓴 말티즈 보리가 마이크 앞에서 인터뷰를 받는 모습",
+    "imageCaption": "",
+    "preserveImageRatio": true,
+    "intro": "안녕하세요, 자연미 피부바디입니다. 오늘은 관리실 대기 공간에 놀러 온 말티즈 보리 이야기를 영상으로 가져왔습니다. 보리가 기자님과 인터뷰를 하는 상상 영상이에요.",
+    "sections": [
+      {
+        "heading": "보리가 관리실에 온 이유",
+        "paragraphs": [
+          "영상 속 보리는 엄마가 어깨가 뻐근하다고 해서 따라왔다고 말합니다. 그리고 엄마가 관리를 받고 나오면 뭐라고 하시는지 기자님이 물어보는 장면이 이어집니다.",
+          "영상은 약 25초이고, 소리를 켜고 보시면 보리의 대답을 들을 수 있어요."
+        ],
+        "inlineVideo": {
+          "src": "/images/bori-interview-2026-12-26.mp4",
+          "poster": "/images/blog-2026-12-26-bori-poster.png",
+          "caption": "보리의 인터뷰 (상상 영상, 약 25초)"
+        }
+      },
+      {
+        "heading": "인터뷰는 이렇게 시작해요",
+        "paragraphs": [
+          "기자님이 \"보리야, 오늘 어디 왔어요?\"라고 묻는 것으로 인터뷰가 시작됩니다. 베레모를 쓴 보리는 의자에 바르게 앉아 마이크를 바라봅니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-26-bori-01.png",
+          "alt": "노트를 든 기자가 마이크를 내밀고 말티즈 보리가 소파에 앉아 있는 장면",
+          "caption": ""
+        }
+      },
+      {
+        "heading": "엄마가 관리받고 나오면",
+        "paragraphs": [
+          "두 번째 질문은 엄마가 관리를 받고 나오면 뭐라고 하시는지입니다. 보리가 어떻게 대답했는지는 영상에서 확인해 보세요."
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-26-bori-02.png",
+          "alt": "기자 앞에서 귀를 쫑긋 세우고 이야기를 듣는 보리",
+          "caption": ""
+        }
+      },
+      {
+        "heading": "마지막 한마디",
+        "paragraphs": [
+          "인터뷰 끝에서 \"그럼 다음에 또 오실 거예요?\"라는 질문에 보리는 자리를 비워 두라고 또박또박 대답합니다. 마지막 장면의 보리 표정이 제일 인상 깊어요."
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-26-bori-03.png",
+          "alt": "마이크를 향해 이야기하는 보리",
+          "caption": ""
+        }
+      },
+      {
+        "heading": "자연미 피부바디는",
+        "paragraphs": [
+          "이 영상은 상상으로 꾸며 본 영상입니다. 아쉽게도 실제 관리실에서는 반려동물 동반이 어렵습니다.",
+          "자연미 피부바디는 대구 신매동의 1인 관리실입니다. 25년 경력 원장이 상담부터 직접 하고, 그날의 피부와 몸 상태에 맞는 관리 방향을 안내해 드려요. 얼굴윤곽이 궁금하신 분도, 어깨와 목이 먼저 신경 쓰이시는 분도 편하게 문의해 주세요. 예약 페이지: https://booking.naver.com/booking/13/bizes/1741377"
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-26-bori-04.png",
+          "alt": "마이크 앞에서 웃고 있는 말티즈 보리",
           "caption": ""
         },
         "phone": {
