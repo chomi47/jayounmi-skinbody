@@ -27,6 +27,72 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    "id": "owner-one-to-one-care-story",
+    "category": "원장 이야기",
+    "title": "대구 신매동 1:1 관리, 제가 이 시간을 좋아하는 이유",
+    "summary": "25년째 한 분 한 분과 마주 앉아 이야기를 듣는 1:1 관리. 원장이 이 시간을 좋아하는 이유를 전합니다.",
+    "date": "2026.12.31",
+    "readTime": "2분",
+    "image": "/images/blog-2026-12-31-owner-one-to-one-01.png",
+    "imageAlt": "그냥 들어드릴게요, 그냥 오세요 문구와 자연미 피부바디 관리실 복도와 베드",
+    "imageCaption": "",
+    "preserveImageRatio": true,
+    "intro": [
+      "저는 1:1 관리를 참 좋아합니다.",
+      "25년째 이 일을 하면서 많은 분을 만났습니다. 몸이 힘들다고 오셨는데, 이야기를 나누다 보면 마음이 더 힘드셨던 분들이 있었습니다.",
+      "그럴 때 제가 대단한 답을 드리는 건 아닙니다. 그냥 듣습니다."
+    ],
+    "sections": [
+      {
+        "heading": "누가 들어 주기만 해도",
+        "paragraphs": [
+          "살아 보니 그렇더라고요. 고민이 많을 때는 해결책이 없어도, 누가 가만히 들어 주기만 해도 마음이 한결 가벼워질 때가 있습니다. 저도 그랬습니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-31-owner-one-to-one-02.jpg",
+          "alt": "자연미 피부바디 관리실 복도와 조명, 베드",
+          "caption": ""
+        }
+      },
+      {
+        "heading": "제가 얻는 게 더 많습니다",
+        "paragraphs": [
+          "사실은 제가 얻는 게 더 많습니다. 고객님들 이야기를 들으면서 살아가는 지혜를 배웁니다. 저도 이만큼 살아왔으니, 제가 겪은 일이 누군가에게 작은 도움이 될 때도 있겠지요.",
+          "그래서 저는 한 분 한 분과 보내는 이 시간이 좋습니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-31-owner-one-to-one-03.jpg",
+          "alt": "자연미 피부바디 대기 공간의 소파와 테이블",
+          "caption": ""
+        }
+      },
+      {
+        "heading": "그날 마음 가는 대로",
+        "paragraphs": [
+          "말씀을 많이 하셔도 괜찮고, 아무 말 없이 쉬다 가셔도 괜찮습니다. 그날 마음 가는 대로 하시면 됩니다."
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-31-owner-one-to-one-04.jpg",
+          "alt": "자연미 피부바디 관리실 안의 꽃과 액자",
+          "caption": ""
+        }
+      },
+      {
+        "heading": "그냥 오세요",
+        "paragraphs": [
+          "그냥 오세요.",
+          "예약은 네이버 예약에서 편하게 남겨 주세요. 예약 페이지: https://booking.naver.com/booking/13/bizes/1741377",
+          "대구 수성구 신매로8길 8-5 1층 · 자연미 피부바디"
+        ],
+        "inlineImage": {
+          "src": "/images/blog-2026-12-31-owner-one-to-one-05.jpg",
+          "alt": "대구 신매동 자연미 피부바디 건물 입구 간판",
+          "caption": ""
+        }
+      }
+    ]
+  },
+  {
     "id": "brow-forehead-comfort-guide",
     "category": "얼굴윤곽 관리",
     "title": "화면을 오래 본 날, 이마와 미간을 편안하게 살피는 법",
