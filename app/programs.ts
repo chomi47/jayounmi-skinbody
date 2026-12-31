@@ -20,8 +20,8 @@ export const CARE_PROGRAMS: CareProgram[] = [
     name: '전신 바디 밸런스',
     description: '얼굴·등·복부·하체를 함께 관리하는 전신 프로그램',
     durationMinutes: 120,
-    price: 170000,
-    packagePrice: 1500000,
+    price: 150000,
+    packagePrice: 1300000,
     path: '/body-care',
   },
   {
@@ -42,8 +42,8 @@ export const CARE_PROGRAMS: CareProgram[] = [
     name: '약손 바디 밸런스',
     description: '옷을 입고 받는 전신 수기 관리',
     durationMinutes: 60,
-    price: 90000,
-    packagePrice: 800000,
+    price: 80000,
+    packagePrice: 700000,
     path: '/body-care',
   },
   {
